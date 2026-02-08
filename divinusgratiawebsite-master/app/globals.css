@@ -1,0 +1,58 @@
+/* Tailwind v4 – single correct import */
+@import "tailwindcss";
+
+/* Brand CSS variables */
+:root {
+  --teal: 181 100% 25%;
+  --charcoal: 0 0% 20%;
+  --beige: 60 56% 91%;
+  --gold: 43 65% 53%;
+  --white: 0 0% 100%;
+
+  --background: var(--white);
+  --foreground: var(--charcoal);
+  --primary: var(--teal);
+  --primary-foreground: var(--white);
+  --secondary: var(--beige);
+  --secondary-foreground: var(--charcoal);
+  --accent: var(--gold);
+  --accent-foreground: var(--white);
+  --border: 0 0% 90%;
+  --input: 0 0% 90%;
+  --ring: var(--teal);
+  --radius: 0.5rem;
+}
+
+/* Theme tokens */
+@theme inline {
+  --font-sans: "Lato", system-ui, sans-serif;
+  --font-serif: "Montserrat", system-ui, sans-serif;
+
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+}
+
+/* Base styles */
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif font-semibold;
+  }
+}
